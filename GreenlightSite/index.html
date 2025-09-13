@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greenlight</title>
+  <meta name="description" content="Greenlight Floricultura — cactos, suculentas e plantas. Venda na quadra do Colégio Filomena de Marco. Curiosidades botânicas e pedidos pelo Instagram.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <img src="img/logo-greenlight.png" alt="Logo Greenlight" class="logo">
+        <div>
+          <h1>Greenlight</h1>
+          <small>Cultive verde, colha vida</small>
+        </div>
+      </div>
+      <nav class="menu">
+        <a href="#produtos">Produtos</a>
+        <a href="#curiosidades">Curiosidades</a>
+        <a href="#local">Onde estamos</a>
+        <a class="btn insta" href="https://instagram.com/green.light_2025" target="_blank" rel="noopener">Pedidos no Instagram</a>
+        <a href="#" id="btnCarrinho">🛒 Carrinho</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero container">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Plantas selecionadas & com carinho</span>
+        <h2>Floresça seu espaço com cactos, suculentas e muito verde.</h2>
+        <p>Somos a <strong>Greenlight</strong>, floricultura com curadoria de plantas fáceis de cuidar, vasos bonitos e kits presenteáveis. Estamos <strong>na quadra do Colégio Filomena de Marco no dia 27/09/2025</strong>.</p>
+        <div class="actions">
+          <a class="btn primary" href="#produtos">Ver catálogo</a>
+        </div>
+      </div>
+
+      <div class="hero-card countdown">
+        <h4>Contando até os segundos para o Evento!</h4>
+        <div id="timer">
+          <div><span id="days">00</span><small>Dias</small></div>
+          <div><span id="hours">00</span><small>Horas</small></div>
+          <div><span id="minutes">00</span><small>Min</small></div>
+          <div><span id="seconds">00</span><small>Seg</small></div>
+        </div>
+        <a class="btn" href="https://instagram.com/green.light_2025" target="_blank" rel="noopener">@green.light_2025</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtos" class="container">
+    <div class="section-title">
+      <h3>Catálogo em destaque</h3>
+      <span class="chip">Prontos para retirada na quadra</span>
+    </div>
+    <div class="grid cards">
+      <article class="card">
+        <img class="thumb" src="img/produto1.jpeg" alt="Cacto">
+        <div class="content">
+          <h4>Pequeno cacto</h4>
+          <p class="price">R$ 20.00</p>
+          <p>Cacto pequeno em um belo vaso de vidro, fácil de cuidar.</p>
+          <button class="addCarrinho" data-nome="Pequeno cacto" data-preco="20">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card">
+        <img class="thumb" src="img/produto2.jpeg" alt="suculentas">
+        <div class="content">
+          <h4>Suculentas</h4>
+          <p class="price">R$ 15.00</p>
+          <p>Suculentas belezas em um vaso de vidro com pedras azuís.</p>
+          <button class="addCarrinho" data-nome="Suculentas" data-preco="15">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card">
+        <img class="thumb" src="img/produto3.png" alt="Vaso">
+        <div class="content">
+          <h4>Cacto e Suculenta</h4>
+          <p class="price">R$ 9.00</p>
+          <p>Mix de cacto e suculenta em vaso pequeno com pedras coloridas.</p>
+          <button class="addCarrinho" data-nome="Cacto e Suculenta" data-preco="9">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card">
+        <img class="thumb" src="img/produto4.jpeg" alt="Outro produto nosso">
+        <div class="content">
+          <h4>Suculenta na Xícara Decorada</h4>
+          <p class="price">R$ 25.00</p>
+          <p>Belas suculenta em uma xícara decorada á mão.</p>
+          <button class="addCarrinho" data-nome="Suculenta na Xícara" data-preco="25">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="produtos" class="container">
+    <div class="grid cards">
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto5.jpeg" alt="Vaso em Pote de Vidro">
+        <div class="content">
+          <h4>Suculenta em Pote de Vidro (feito sob encomenda)</h4>
+          <p class="price">R$ 25.00</p>
+          <p>Vaso estilizado em pote de vidro com camadas coloridas.</p>
+          <button class="addCarrinho" data-nome="Suculenta em Pote de Vidro" data-preco="25">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto6.jpeg" alt="Mini Suculentas">
+        <div class="content">
+          <h4>Jardineira</h4>
+          <p class="price">R$ 20.00</p>
+          <p>Suas plantinhas preferidas em embalagem preta.</p>
+          <button class="addCarrinho" data-nome="Jardineira" data-preco="20">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto7.jpeg" alt="Suculentas no Vaso Roxo">
+        <div class="content">
+          <h4>Jardineira Pequena</h4>
+          <p class="price">R$ 15.00</p>
+          <p>Charmosas suculentas em vaso roxo decorado.</p>
+          <button class="addCarrinho" data-nome="Jardineira Pequena" data-preco="15">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto8.jpeg" alt="Suculentas em Vaso Preto">
+        <div class="content">
+          <h4>Suculentas em Vaso Preto</h4>
+          <p class="price">R$ 10.00</p>
+          <p>Arranjo delicado com pedras azuis decorativas.</p>
+          <button class="addCarrinho" data-nome="Suculentas em Vaso Preto" data-preco="10">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto9.jpeg" alt="Suculentas em Vaso de Vidro Redondo">
+        <div class="content">
+          <h4>Jardineira em Vaso de Vidro Áquario</h4>
+          <p class="price">R$ 55.00</p>
+          <p>Arranjo com suculentas variadas em pote de vidro redondo decorado.</p>
+          <button class="addCarrinho" data-nome="Jardineira em Vaso de Vidro Áquario" data-preco="55">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto10.jpeg" alt="Cacto em Vaso de Vidro">
+        <div class="content">
+          <h4>Cacto em Vaso de Vidro</h4>
+          <p class="price">R$ 45.00</p>
+          <p>Cacto decorativo em pote baixo de vidro com pedras coloridas.</p>
+          <button class="addCarrinho" data-nome="Cacto em Vaso de Vidro" data-preco="45">Adicionar ao carrinho</button>
+        </div>
+      </article>
+      <article class="card planta mais">
+        <img class="thumb" src="img/produto11.jpeg" alt="Cacto em Vaso Estilizado">
+        <div class="content">
+          <h4>Arranjo em Jarro de Vidro</h4>
+          <p class="price">R$ 50.00</p>
+          <p>Belo arranjo de cacto e suculentas em um jarro de vidro.</p>
+          <button class="addCarrinho" data-nome="Arranjo em Jarro de Vidro" data-preco="50">Adicionar ao Carrinho</button>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center; margin-top: 20px;">
+      <button id="btnMostrarMais">Mostrar mais</button>
+    </div>
+  </section>
+
+  <section id="curiosidades" class="container">
+    <div class="section-title">
+      <h3>Curiosidades e Dicas de cuidado</h3>
+    </div>
+    <div class="accordion">
+      <details>
+        <summary>Suculentas preferem luz indireta forte</summary>
+        <p>Coloque perto de janelas claras. Folhas esticando e perdendo cor indicam estioamento (falta de luz). Vire o vaso semanalmente para crescer uniforme.</p>
+      </details>
+      <details>
+        <summary>Segredo dos cactos</summary>
+        <p>Cactos amam o sol e pouca água! Regue só quando a terra estiver bem seca.</p>
+      </details>
+    </div>
+    <div class="accordion">
+      <details>
+        <summary>Ambiente arejado</summary>
+        <p>Evite locais muito úmidos ou fechados.</p>
+      </details>
+    </div>
+    <div class="accordion">
+      <details>
+        <summary>Decoração viva e prática</summary>
+        <p>Além de contribuir para saúde mental, um verde minimalista combina com qualquer cantinho da casa.</p>
+      </details>
+    </div>
+  </section>
+  <section id="local" class="container">
+    <div class="section-title">
+      <h3>Onde estamos</h3>
+    </div> 
+    <div class="local">
+      <div class="hero-card">
+        <h4>Venda por DM no nosso Instagram</h4>
+        <p>Além de vendermos pelo site <strong>também fazemos pedidos via instagram.</strong> Aceitamos PIX e dinheiro.</p>
+        <a class="btn insta2" href="https://instagram.com/green.light_2025" target="_blank" rel="noopener">Clique aqui e faça pedidos no nosso Instagram</a>
+      </div>
+      <div class="hero-card">
+        <h4>Onde fica?</h4>
+        <p>Use o mapa para traçar sua rota até a quadra do Colégio Filomena de Marco.</p>
+        <div class="map-wrap">
+          <iframe title="Mapa da Greenlight" src="https://www.google.com/maps?q=Col%C3%A9gio%20Filomena%20de%20Marco&output=embed" width="100%" height="320" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+<div id="cart-icon">🛒 <span id="cart-count">0</span></div>         
+<div id="carrinhoModal" class="modal">
+  <div class="modal-content">
+    <span id="closeCarrinho">&times;</span>
+    <h3>🛒 Seu Carrinho</h3>
+    <ul id="listaCarrinho"></ul>
+    <p><strong>Total: R$ <span id="totalCarrinho">0.00</span></strong></p>
+    <button id="finalizarCompra">Finalizar com PIX</button>
+
+
+    </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Greenlight</strong>
+        <p>Floricultura local de cactos, suculentas e plantas que cabem na sua rotina.</p>
+      </div>
+      <div>
+        <p><strong>Endereço</strong><br>Quadra do <em>Colégio Filomena de Marco</em></p>
+        <p><strong>Pedidos</strong><br><a href="https://instagram.com/green.light_2025" target="_blank" rel="noopener">@green.light_2025</a></p>
+      </div>
+    </div>
+    <div class="copy">© <span id="year"></span> Greenlight — Cultive verde, colha vida.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
